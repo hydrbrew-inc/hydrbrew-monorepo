@@ -126,6 +126,10 @@ export const Layout = withWeaverse(function RootLayout({
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta
+          name="google-site-verification"
+          content="bgo6bZcXlZdVOmOQlQV9wUS8XIQN7IXH-9u4_kI7X7E"
+        />
         <script
           id="shopify-features"
           type="application/json"
